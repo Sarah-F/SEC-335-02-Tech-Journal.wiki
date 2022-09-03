@@ -25,3 +25,20 @@ Note: Use vcenter02
 ~~now you can copy paste
 
 ## Wireguard
+* Open Kali box
+* Go to terminal window
+* * Install wireguard, enter the following lines of code
+```
+sudo apt install wireguard
+sudo -i
+cp /home/champuser/Desktop/wg0.conf /etc/wireguard
+exit
+sudo wg-quick up wg0
+ip a
+ping 10,0.5.22
+nslookup 10.0.5.22
+```
+
+
+Deliverable 1:
+Image of ip a command and chrome search of 10.0.5.21
