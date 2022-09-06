@@ -28,7 +28,26 @@ done
 
 ## fping
 * Deliverable 3.  Now, do the same thing with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts.  You may need to throw out error messages.  Provide a screenshot similar to the one below.
-* sudo fping -c 1 -g 10.0.5.2 10.0.5.50 >> sweep2.txt
+* ```sudo fping -c 1 -g 10.0.5.2 10.0.5.50 | cut -d " " -f 1 >> sweep2.txt```
+* ```sudo fping -c 1 -g 10.0.5.2 10.0.5.50 | cut -d " " -f 1 sweep2.txt```
+* ```you can also do cut -b 1-9 instead of -d...1```
+* Deliverable 3: screenshot of fping commands and of cat sweep2.txt
 
-cut everything after semicolon
+## nmap
+* Deliverable 4.  Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  3xecute nmap with this exercise.  Capture traffic on wg0 using Wireshark.  Provide a screenshot of your wireshark output.  
+* Open wireshark
+    * select wg0 to start packet capture
+* open terminal, type the following in the command line
+    * ```nmap =sn 10.0.5.21"```
+* Deliverable 4: take pic of wireshark results and terminal output
+
+## Deliverable 6.  Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep.txt similarly to the code written for ping and fping.  Take a screenshot that shows the execution and output.
+* ```sudo nmap -sn 10.0.5.2-50 | grep "report for" | cut -d " " -f 5 >> sweep3.txt```
+* Deliverable 6: take screenshot of code and cat sweep3.txt command and output
+
+## Deliverable 8. Tech Journal - Reflections include trials, tribulations and commentary that will be useful to your future self. 
+* It took a while to figure out how to save the files to the sweep.txt document and also a bit to figure out how to cut out the extra info in order to only have the IP addresses left. Looking at the language documentation, example code, and using --help really helped
+
+
+
 
