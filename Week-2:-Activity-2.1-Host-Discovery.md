@@ -24,4 +24,11 @@ done
 ```
 ```bash sweep.sh > sweep.txt```
 * to find file on desktop click home, click champuser
+## Deliverable 2: ```cat sweep.sh``` ```sweep.txt```
+
+## fping
+* Deliverable 3.  Now, do the same thing with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts.  You may need to throw out error messages.  Provide a screenshot similar to the one below.
+* sudo fping -c 1 -g 10.0.5.2 10.0.5.50 >> sweep2.txt
+
+cut everything after semicolon
 
