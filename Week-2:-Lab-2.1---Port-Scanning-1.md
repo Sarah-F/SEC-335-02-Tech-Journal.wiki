@@ -15,7 +15,7 @@ Deliverable 1: take pic of wireshark results
 * Create a short  list of popular tcp ports (exhaustive scans do take time)
     * Create a new file in the champuser folder, call it portList.txt and add the following ports on separate lines:20,21,22,23,25,26,53,80,110,119,123,143,151,161,194,443,445,3389,8080
 * Recreate the script shown in 3.  Collaborate with your teammates and add enhancements such as error checking, parameter and option checking and output enhancement (in its current state it provides csv output).  Make sure to give credits in your code with a few comments.
-* Code for script
+* Code for script, do in terminal
 ```nano portscanner.ssh```
 ```
 #!/bin/bash
@@ -28,6 +28,7 @@ for host in $(cat $hostfile); do
     timeout .1 bash -c "echo >/dev/tcp/$host/$port" 2>/dev/null &&
   done
 done
+^x^y
 ```
 
 
