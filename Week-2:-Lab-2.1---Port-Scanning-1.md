@@ -30,10 +30,8 @@ for host in $(cat $hostfile); do
 done
 ^x^y
 ```
-
-
-
-
+* Deliverable 2.  Execute your script (demo your enhancements as well), provide a source code listing (also upload this to your technical journal).  Capture a screenshot of your program run similar to the one below.
+```./portscanner.sh sweep3.txt portList.txt```
 
 
 
