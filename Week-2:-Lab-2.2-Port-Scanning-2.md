@@ -31,9 +31,52 @@
 
 ## Remote Desktop
 * Deliverable 2.  Figure out how to enable Remote Desktop Services on your windows 10 system using the gui, powershell or the command prompt and conduct an nmap scan against the rdp tcp port from your kali system.  Show the nmap command and results similar to the one below.(make sure to document this in your tech journal)
-  * Open powershell with admin privilages, run the following two lines of code
+  * In win10 box, Open powershell with admin privilages, run the following two lines of code
 ```
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
 https://pureinfotech.com/enable-remote-desktop-powershell-windows-10/
+  * IN Kali box, open terminal, ```sudo nmap 10.0.17.137 -p 3389```
+* Deliverable 2: screenshot of nmap command
+
+* Deliverable 3.  On Kali, make sure remmina is installed and figure out how to initiate an RDP session to your windows box.  Provide a screenshot similar to the one below.
+  * On kali box, Install remmina
+```
+sudo apt-get update
+sudo apt-get install remmina
+```
+  * After install click on search bar icon (top left hand corner) and open remmina, enter your windows ip address in RDP bar (10.0.17.137), log in window will pop up, enter user and pass (there is no domain)
+* Deliverable 3: Screenshot of RDP
+
+## Version Detection
+* nmap can go the extra mile and attempt to get specific version information on a system.  Let's try a couple techniques against the RDP port.
+* Deliverable 4.  Add the -sV flag to your previous nmap scan against rdp on windows 10 and provide a screenshot similar to the one below (include your nmap command).  You will note a bit more verbiage than seen without the flag.
+  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -sV -p 3389```
+* Deliverable 4: screenshot of nmap command
+
+
+## OS Detection, Version Detection, Script Scanning and traceroute
+* Deliverable 5.  Replace -sV with -A to attempt to derive more information on the host and exposed service.  Provide a screenshot similar to the one below.  You will notice that the rdp-ntlm-info script provides a good deal of information (1) and that the OS detection output is not very accurate at all.
+  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -A -p 3389```
+* Deliverable 5: screenshot of nmap command
+
+* Deliverable 6.  Run an nmap scan against your windows 10 system.  Only target tcp ports 1-6000.  Provide a screenshot showing your command and output.
+  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -p 1-6000```
+* Deliverable 6: screenshot of nmap command
+
+## More open ports
+* Turn on file and print sharing
+  * On win10 box
+  * Go to Control Panel > Network and Internet, Network and Sharing Center > Change Advanced Sharing Settings
+    * Click the drop down menu next to private, turn on file and printer sharing, save changes
+
+* Deliverable 7, Rescan ports 1-6000.  Provide a screenshot similar to the one below that shows your command and results.  You will note that 3 new ports have been exposed.
+  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -p 1-6000```
+* Deliverable 7: screenshot of nmap command
+
+* Deliverable 8. Figure out how to run a version scan against only the ports exposed above.  Provide a screenshot showing your nmap command and the output similar to the one below.
+  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -sV -p 135,139,445,3389```
+
+
+
