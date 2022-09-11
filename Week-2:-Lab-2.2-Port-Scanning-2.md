@@ -73,7 +73,10 @@ sudo apt-get install remmina
 
 * Deliverable 7, Rescan ports 1-6000.  Provide a screenshot similar to the one below that shows your command and results.  You will note that 3 new ports have been exposed.
   * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -p 1-6000```
+  * This didn't work, in win10 tried this command to deal with firewall issues ```netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=Yes```
+
 * Deliverable 7: screenshot of nmap command
+
 
 * Deliverable 8. Figure out how to run a version scan against only the ports exposed above.  Provide a screenshot showing your nmap command and the output similar to the one below.
   * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -sV -p 135,139,445,3389```
