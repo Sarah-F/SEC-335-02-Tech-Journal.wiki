@@ -52,17 +52,17 @@ sudo apt-get install remmina
 ## Version Detection
 * nmap can go the extra mile and attempt to get specific version information on a system.  Let's try a couple techniques against the RDP port.
 * Deliverable 4.  Add the -sV flag to your previous nmap scan against rdp on windows 10 and provide a screenshot similar to the one below (include your nmap command).  You will note a bit more verbiage than seen without the flag.
-  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -sV -p 3389```
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -sV -p 3389```
 * Deliverable 4: screenshot of nmap command
 
 
 ## OS Detection, Version Detection, Script Scanning and traceroute
 * Deliverable 5.  Replace -sV with -A to attempt to derive more information on the host and exposed service.  Provide a screenshot similar to the one below.  You will notice that the rdp-ntlm-info script provides a good deal of information (1) and that the OS detection output is not very accurate at all.
-  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -A -p 3389```
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -A -p 3389```
 * Deliverable 5: screenshot of nmap command
 
 * Deliverable 6.  Run an nmap scan against your windows 10 system.  Only target tcp ports 1-6000.  Provide a screenshot showing your command and output.
-  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -p 1-6000```
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -p 1-6000```
 * Deliverable 6: screenshot of nmap command
 
 ## More open ports
@@ -72,14 +72,20 @@ sudo apt-get install remmina
     * Click the drop down menu next to private, turn on file and printer sharing, save changes
 
 * Deliverable 7, Rescan ports 1-6000.  Provide a screenshot similar to the one below that shows your command and results.  You will note that 3 new ports have been exposed.
-  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -p 1-6000```
-  * This didn't work, in win10 tried this command to deal with firewall issues ```netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=Yes```
-
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -p 1-6000```
+  * This didn't work, to fix, open win10, open command prompt, run as administrator, tried this command to deal with firewall issues and it worked ```netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=Yes```
+https://www.tenforums.com/tutorials/49753-turn-off-file-printer-sharing-windows-10-a.html
 * Deliverable 7: screenshot of nmap command
 
-
 * Deliverable 8. Figure out how to run a version scan against only the ports exposed above.  Provide a screenshot showing your nmap command and the output similar to the one below.
-  * In Kali box, open terminal, ```sudo nmap  10.0.17.137 -sV -p 135,139,445,3389```
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -sV -p 135,139,445,3389```
+* Deliverable 8: screenshot of nmap command
+
+* Deliverable 9.  Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan.  Provide a screenshot showing your command and output similar to the one below.  You will notice we have smb and netbios related information.
+  * In Kali box, open terminal, ```sudo nmap 10.0.17.137 -A -p 135,139,445,3389```
+* Deliverable 9: screenshot of nmap command
+
+
 
 
 
