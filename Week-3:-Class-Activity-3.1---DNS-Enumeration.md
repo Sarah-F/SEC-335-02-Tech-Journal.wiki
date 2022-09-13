@@ -56,11 +56,30 @@ cat dns-servers2.txt | grep -v "Nmap" | cut -d " " -f 2 | sort -u
 * Deliverable 5: screenshot of sudo nmap and cat commands
 
 ## reverse lookup with nmap
-Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server.  See if you can do some magic with grep and cut or awk to produce output similar to the one below.  Provide a screenshot showing your modified nmap run.  Note, you may have different hosts listed as our target environment changes and grows over time.
+* Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server.  See if you can do some magic with grep and cut or awk to produce output similar to the one below.  Provide a screenshot showing your modified nmap run.  Note, you may have different hosts listed as our target environment changes and grows over time.
 * In kali, in terminal
 ```
 sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep ".org" | cut -d " " -f 5,6  
 ```
+* Deliverable 6: screenshot if nmap command
+
+## zone transfer
+* Refer to the following site:  https://digi.ninja/projects/zonetransferme.php.  The documentation is simply outstanding.
+* This security researcher has kindly set up a weak dns server that allows zone transfer.  We will use the following commands to see what a successful zone transfer looks like.
+
+### find the name servers.
+* in Kali, run the following commands
+```dig @8.8.8.8 +short NS zonetransfer.me```
+* 💡Note, in some of the later versions of Kali, you need to hunt down the name servers within very verbose output.
+### attempt the zone transfer
+```
+dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
+dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
+```
+### some parsing of zt.txt
+```cat zt.txt | awk ['print $1"\t\t\t"S5] | grep -v ";"```
+
+* Deliverable 7.  zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.  Provide a screenshot similar to the one below.  Note, the screenshot below is not quite perfect as not every host has an IP address.
 
 
 
