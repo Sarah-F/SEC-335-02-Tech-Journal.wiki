@@ -5,7 +5,7 @@
 * In lab 2.1 we used a technique to port scan using bash.  With a partner, revise your code to repeat this scan against 10.0.5.0/24, targeting the TCP port associated with DNS.  Pass a network prefix like (10.0.5) and a port (53) and scan from .1 through .254 on the network for DNS. 
 * In kali, in terminal, do the following
   * nano portscanner.sh 
-https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
+  * https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
   * bash portscanner2.sh 10.0.5 53 >> dns-servers.txt
   * cat dns-servers.txt
 
@@ -33,7 +33,7 @@ https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Ac
 * Deliverable 3.  Write a script that takes a network prefix and a specific dns server in which to perform a lookup.  Assume a /24 network.  Provide a screenshot similar to the one below showing the program run.
 * In kali, in terminal, do the following
   * nano dns-resolver.sh 
-https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
+  * https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
   * bash ./dns-resolver.sh 10.0.5 10.0.5.22
 * Deliverable 3: screenshot of bash command
 
