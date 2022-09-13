@@ -52,5 +52,14 @@ https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Ac
 sudo nmap 10.0.5.0/24 -Pn -p 53 --open -oN dns-servers2.txt
 cat dns-servers2.txt | grep "for" | cut -d " " -f 5
 ```
+* Deliverable 5: screenshot of sudo nmap and cat commands
+
+## reverse lookup with nmap
+Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server.  See if you can do some magic with grep and cut or awk to produce output similar to the one below.  Provide a screenshot showing your modified nmap run.  Note, you may have different hosts listed as our target environment changes and grows over time.
+* In kali, in terminal
+```
+sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep "local" | cut -d " " -f 5,6  
+```
+
 
 
