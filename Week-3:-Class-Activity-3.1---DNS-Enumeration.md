@@ -50,7 +50,7 @@ https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Ac
 * In kali, in terminal
 ```
 sudo nmap 10.0.5.0/24 -Pn -p 53 --open -oN dns-servers2.txt
-cat dns-servers.txt | grep "for" | cut -d " " -f 5
+cat dns-servers2.txt | grep "for" | cut -d " " -f 5
 ```
 
 
