@@ -80,6 +80,7 @@ dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
 ```cat zt.txt | awk {'print $1"\t\t\t"$5'} | grep -v ";"```
 
 * Deliverable 7.  zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.  Provide a screenshot similar to the one below.  Note, the screenshot below is not quite perfect as not every host has an IP address.
-
+```cat zt.txt| grep -E  "([0-9]{1,3}[.]){3}[0-9]{1,3}" | awk {'print $1","$5'} | grep -v ";"```
+* Deliverable 7: screenshot of cat command
 
 
