@@ -3,8 +3,9 @@
 ## DNS Enumeration using bash
 * 💡DNS can be a treasure trove of information for penetration testers.  Hostnames, naming conventions, hierarchical namespaces and of course IP resolution can focus your attack efforts.  A misconfigured DNS server can also provide a great deal of information.
 * In lab 2.1 we used a technique to port scan using bash.  With a partner, revise your code to repeat this scan against 10.0.5.0/24, targeting the TCP port associated with DNS.  Pass a network prefix like (10.0.5) and a port (53) and scan from .1 through .254 on the network for DNS. 
+* In kali, in terminal, do the following
   * nano portscanner.sh 
-https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/portscanner2.sh (github link to bash file)
+https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
   * bash portscanner2.sh 10.0.5 53 >> dns-servers.txt
   * cat dns-servers.xt
 
@@ -20,4 +21,36 @@ https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/portscanne
 * commit changes locally (4)
 * push changes to your github based repo(5).  Here is a sample transaction.
 * See your latest git submission on github (6)
+
+## Deliverable 2.  Provide a screenshot similar to the one below that shows your directory structure and the source code of your /24 port scanner.
+
+## DNS Reverse Lookup
+* Go ahead and ignore 10.0.5.2 (the firewall if it shows up in your scan) and settle in on the one other DNS server (10.0.5.22) that you've found.  We are going to attempt a zone transfer. This won't work because it is a secured DNS server.
+  * In Kali, in terminal, enter the following line of code ```dig axfr 10.0.5.22```
+* Now, let's try a reverse lookup.  Take a look at the following nslookup command.  We can force nslookup to use a specific dns server (2) to lookup a host (1)
+  * In Kali, in terminal, enter the following line of code ```nslookup 10.0.5.21 10.0.5.22```
+
+* Deliverable 3.  Write a script that takes a network prefix and a specific dns server in which to perform a lookup.  Assume a /24 network.  Provide a screenshot similar to the one below showing the program run.
+* In kali, in terminal, do the following
+  * nano dns-resolver.sh 
+https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
+  * bash ./dns-resolver.sh 10.0.5 10.0.5.22
+* Deliverable 3: screenshot of bash command
+
+* Deliverable 4.  Provide a screenshot similar to the one below that shows your directory structure and the source code of your dns resolver.
+
+## using nmap
+* Deliverable 5.  Use nmap to find your DNS servers.  Figure out how to:
+  * skip host discovery
+  * use a grepable output to send results to dns-servers2.txt
+  * only scan for a single tcp port across 10.0.5.0/24
+  * only report "open" ports
+  * see if you can use a bash 1 or 2 liner to list the unique IP addresses that respond to DNS lookups.
+* Provide a screenshot similar to the one below that shows the nmap run and output as well as the parsing of dns-servers2.txt
+* In kali, in terminal
+```
+sudo nmap 10.0.5.0/24 -Pn -p 53 --open -oN dns-servers2.txt
+cat dns-servers.txt | grep "for" | cut -d " " -f 5
+```
+
 
