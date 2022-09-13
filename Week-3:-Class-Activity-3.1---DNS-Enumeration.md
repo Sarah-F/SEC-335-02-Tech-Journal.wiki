@@ -7,7 +7,7 @@
   * nano portscanner.sh 
 https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Activity%203.1%20DNS%20Enumeration/portscanner2.sh
   * bash portscanner2.sh 10.0.5 53 >> dns-servers.txt
-  * cat dns-servers.xt
+  * cat dns-servers.txt
 
 * Deliverable 1.  Provide a screenshot of your /24 port scan against 10.0.5.0/24 similar to the one below.
   *  Screenshot of bash and cat command
@@ -48,9 +48,10 @@ https://github.com/Sarah-F/SEC-335-02-Tech-Journal/blob/main/Week%203/Class%20Ac
   * see if you can use a bash 1 or 2 liner to list the unique IP addresses that respond to DNS lookups.
 * Provide a screenshot similar to the one below that shows the nmap run and output as well as the parsing of dns-servers2.txt
 * In kali, in terminal
+#* this is where dns-servers2.txt is created
 ```
-sudo nmap 10.0.5.0/24 -Pn -p 53 --open -oN dns-servers2.txt
-cat dns-servers2.txt | grep "for" | cut -d " " -f 5
+sudo nmap 10.0.5.0/24 -Pn -p 53 --open -oG dns-servers2.txt
+cat dns-servers2.txt | grep -v "Nmap" | cut -d " " -f 2 | sort -u
 ```
 * Deliverable 5: screenshot of sudo nmap and cat commands
 
@@ -58,7 +59,7 @@ cat dns-servers2.txt | grep "for" | cut -d " " -f 5
 Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server.  See if you can do some magic with grep and cut or awk to produce output similar to the one below.  Provide a screenshot showing your modified nmap run.  Note, you may have different hosts listed as our target environment changes and grows over time.
 * In kali, in terminal
 ```
-sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep "local" | cut -d " " -f 5,6  
+sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep ".org" | cut -d " " -f 5,6  
 ```
 
 
