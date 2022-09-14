@@ -22,7 +22,52 @@
 * push changes to your github based repo(5).  Here is a sample transaction.
 * See your latest git submission on github (6)
 
+
+* In Chrome do the following:
+  * Open Github, Go to settings, Click SSH and GPG keys, Click New SSH key, title: sec335-public-key (DO NOT CLICK ADD SSH KEY YET)
+* In kali, do the following
+  * 
+```
+ssh-keygen
+  #click enter for all settings
+cd .ssh
+cat *.pub
+```
+* Copy the output of the cat command and go back to github and paste it into the box called key in the github keygen page, click add ssh key
+* Go to the SEC-335-02-TechJournal page, click the green code button, click ssh, copy the link in the box
+* Go back to Kali,  in terminal
+```
+cd
+mkdir sec335
+git clone [link copied from above]
+  #must click yes
+ls
+cd sec335
+cd SEC-335-02-Tech-Journal
+cd 'Week 3'
+#echo test > test.txt
+cp ~/Week 3/dns* .
+ls
+git add .
+git config --global user.email sfornaldes@gmail.com
+git config --global user.name "Sarah-F"
+git commit -m "week 3 dns servers"
+
+```
+
+
+```
+bash portscanner2.sh 10.0.5 53 >> dns-servers.txt
+sudo apt-get0install git
+git status
+```
+
+
+
+
 ## Deliverable 2.  Provide a screenshot similar to the one below that shows your directory structure and the source code of your /24 port scanner.
+
+
 
 ## DNS Reverse Lookup
 * Go ahead and ignore 10.0.5.2 (the firewall if it shows up in your scan) and settle in on the one other DNS server (10.0.5.22) that you've found.  We are going to attempt a zone transfer. This won't work because it is a secured DNS server.
