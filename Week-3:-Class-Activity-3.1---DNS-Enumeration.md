@@ -22,7 +22,11 @@
 * push changes to your github based repo(5).  Here is a sample transaction.
 * See your latest git submission on github (6)
 
-
+* in Kali, do the following
+```
+sudo apt-get install git
+git status
+```
 * In Chrome do the following:
   * Open Github, Go to settings, Click SSH and GPG keys, Click New SSH key, title: sec335-public-key (DO NOT CLICK ADD SSH KEY YET)
 * In kali, do the following
@@ -52,18 +56,8 @@ git add .
 git config --global user.email sfornaldes@gmail.com
 git config --global user.name "Sarah-F"
 git commit -m "week 3 dns servers"
-
+git push
 ```
-
-
-```
-bash portscanner2.sh 10.0.5 53 >> dns-servers.txt
-sudo apt-get0install git
-git status
-```
-
-
-
 
 ## Deliverable 2.  Provide a screenshot similar to the one below that shows your directory structure and the source code of your /24 port scanner.
 
