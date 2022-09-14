@@ -48,9 +48,10 @@ git clone [link copied from above]
 ls
 cd sec335
 cd SEC-335-02-Tech-Journal
-cd 'Week 3'
+cd 'Week3'
+cd 'Class Activity 3.1 DNS Enumeration'
 #echo test > test.txt
-cp ~/Week 3/dns* .
+cp ~/'Week 3/dns* .
 ls
 git add .
 git config --global user.email sfornaldes@gmail.com
