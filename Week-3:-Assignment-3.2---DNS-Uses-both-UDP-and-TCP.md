@@ -9,8 +9,13 @@
 
 * Deliverable 2.  Figure out how to coax nslookup to use tcp and repeat the lookup, continuing to capture packets to tcp/udp 53.  Provide a screenshot similar to the one below that shows the modified nslookup command and the new packets.  The illustration is also a reminder of why UDP is so efficient.
   * On Kali box
-  * Open wireshark, begin a new wireshark session on wg0.
+  * Open wireshark, set capture filter to port 53 (just type in port 53), begin a new wireshark session on eth0.
   * Open terminal ```nslookup -vc 10.0.5.21 10.0.5.22```
+```
+dig @8.8.8.8 +short NS zonetransfer.me
+dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
+dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
+```
   * After you complete the wireshark, enter ```tcp.stream eq 0``` in the filter bar of wireshark
 * Deliverable 2: screenshot of nslookup and wireshark
 
