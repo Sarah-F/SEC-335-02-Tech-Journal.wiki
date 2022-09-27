@@ -23,14 +23,12 @@ Deliverable 1: screenshot of nslookup command
   * Passwords will come from Proper Nouns on the bio pages
   * Create a separate wordlist for each staff member member
   * Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
-
+```
 cewl -d 1 -v http://10.0.5.21/bios/frodo -w frodoPass.txt
 cewl -d 1 -v http://10.0.5.21/bios/pippin -w pippinPass.txt
 cewl -d 1 -v http://10.0.5.21/bios/bilbo -w bilboPass.txt
 cewl -d 1 -v http://10.0.5.21/bios/samwise -w samwisePass.txt
-
-
-
+```
 
 
 
