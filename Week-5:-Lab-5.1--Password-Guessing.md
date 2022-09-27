@@ -69,6 +69,13 @@ Deliverable 3.  Let's see if we can get a little more information on your websit
 dirb http://10.0.5.21 -r -w
 ```
 
+Deliverable 4.  Provide a screenshot that displays a prompt when attempting to access a protected directory.
+```
+Go to chrome in kali box
+enter the following in search bar
+10.0.5.21/admin
+```
+
 
 deliverbale 5:
 * used hydra
