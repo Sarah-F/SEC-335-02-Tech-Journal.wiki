@@ -10,7 +10,11 @@ Deliverable 1: screenshot of nslookup command
 
 ## Password Guessing
 * Running some quicker tests to try and uncover a few accounts that may be using easy-to-guess passwords may provide a simple initial foothold.  We will come back to other password-cracking techniques later in the exploit stage - as many of them are more beneficial once you have some access to the systems.
+* used hydra
+```
+hydra -l bilbo -P bilbo.mangled.txt 10.0.5.21 http-get /admin/
 
+```
 ## Class Lab: Hacking the Shire Staff
 ## Wordlists and Dictionaries
 * Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization.
