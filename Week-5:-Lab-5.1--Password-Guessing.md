@@ -56,8 +56,15 @@ rsmangler --file samwisePassSmall.txt -x 12 -m 9  -l -s -e -i -p -u  -a --outp
 ```
 wc -l *PassSmall.txt
 wc -l *mangled.txt
-
 ```
+* note:  the list to be mangled needs to have a newline at the bottom of it.  When you look at it in nano, make sure there is a line after the last word.
+
+## Password Guessing
+* Target Server: 10.0.5.21
+* Deliverable 2.  Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions.  Provide a screenshot of both your command and results.
+
+Deliverable 3.  Let's see if we can get a little more information on your website such as hidden directories.  Research the dirb command and run it against the webserver.  Turn off recursion.   Provide a screenshot of anything secret you've found.
+
 
 
 //Frodo pass starts with capital F
