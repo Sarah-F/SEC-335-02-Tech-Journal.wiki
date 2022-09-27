@@ -52,6 +52,12 @@ rsmangler --file frodoPassSmall.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output
 rsmangler --file pippinPassSmall.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output pippin.mangled.txt
 rsmangler --file samwisePassSmall.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output samwise.mangled.txt
 ```
+* Use wc -l filename to count amount of words in files
+```
+wc -l *PassSmall.txt
+wc -l *mangled.txt
+
+```
 
 
 //Frodo pass starts with capital F
