@@ -10,11 +10,7 @@ Deliverable 1: screenshot of nslookup command
 
 ## Password Guessing
 * Running some quicker tests to try and uncover a few accounts that may be using easy-to-guess passwords may provide a simple initial foothold.  We will come back to other password-cracking techniques later in the exploit stage - as many of them are more beneficial once you have some access to the systems.
-* used hydra
-```
-hydra -l bilbo -P bilbo.mangled.txt 10.0.5.21 http-get /admin/
 
-```
 ## Class Lab: Hacking the Shire Staff
 ## Wordlists and Dictionaries
 * Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords. Many files are available to download but crawling websites is a useful way to gather words/usernames that may be uniquely associated with a particular organization.
@@ -66,7 +62,10 @@ wc -l *mangled.txt
 ## Password Guessing
 * Target Server: 10.0.5.21
 * Deliverable 2.  Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions.  Provide a screenshot of both your command and results.
-
+* used hydra
+```
+hydra -l bilbo -P bilbo.mangled.txt 10.0.5.21 http-get /admin/
+```
 Deliverable 3.  Let's see if we can get a little more information on your website such as hidden directories.  Research the dirb command and run it against the webserver.  Turn off recursion.   Provide a screenshot of anything secret you've found.
 
 
