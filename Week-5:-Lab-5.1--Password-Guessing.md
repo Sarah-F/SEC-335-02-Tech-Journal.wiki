@@ -31,6 +31,7 @@ cewl -d 1 -v http://10.0.5.21/bios/samwise -w samwisePass.txt
   * Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
 
 *****AT THIS POINT, FOR FILE ORGANIZATION I PUT THE NEW TXT FILES IN A WEEK5 > ACTIVITY5.1 FOLDER AND CD'd INTO THAT FOLDER
+cd Week5/Activity5.1
 * Open the new txt files you made (frodoPass, pippinPass, bilboPass, samwisePass) and filter out everything except proper nouns. 
 * Named everything bilboPassSmall.txt, frodoPassSmall.txt, pippinPassSmall.txt, samwisePassSmall.txt
 
@@ -119,5 +120,6 @@ ssh samwise@10.0.5.21
 
 
 
+cd Week5/Activity5.1
 
 
