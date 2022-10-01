@@ -110,10 +110,10 @@ hydra -l samwise.gamgee -P samwise.mangled.txt 10.0.5.21 -t 4 ssh
 
 
 
-ssh bilbo@10.0.5.21
-ssh frodo@10.0.5.21
-ssh pippin@10.0.5.21
-ssh samwise@10.0.5.21
+ssh bilbo.baggins@10.0.5.21
+ssh frodo.baggins@10.0.5.21
+ssh pippin.took@10.0.5.21
+ssh samwise.gamgee@10.0.5.21
 
 ```
 
