@@ -16,4 +16,6 @@
 mount -rw -o remount /
 passwd
 df -h
+sync
+umount /
 ```
