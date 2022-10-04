@@ -42,17 +42,18 @@ tail -n 3 /etc/passwd
 
 * Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt respectively.
 * Make a week6 directory, Make 2 text files wit the respective outputs of both commands
-Deliverable 3.  Examine user Galadriel's shadow entry.
+Deliverable 3.  Examine user Galadriel's shadow entry. Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
 <img width="745" alt="Deliverable 3 1" src="https://user-images.githubusercontent.com/60114072/193857198-7ec94360-2da4-412f-b4da-7c3da3565e1d.png">
-  * What is the salt?: The salt is everything between the third and fourth $. The salt is $poPWvLT/CfA/sXS/$
+  * What is the salt?: The salt is everything between the third and fourth $. The salt is ```$poPWvLT/CfA/sXS/$```
 <img width="745" alt="Deliverable 3 2" src="https://user-images.githubusercontent.com/60114072/193860311-5579b3c3-8dd3-47dd-837c-dd3d5a9ea01e.png">
-  * What is the hashed salt+password? The hashed salt + password is everything between the fourth and fifth $, the hashed salt + password is $lHbu1...:7:::
+  * What is the hashed salt+password? The hashed salt + password is everything after the fourth $, the hashed salt + password is ```$lHbu1...:7:::```
 <img width="745" alt="Deliverable 3 3" src="https://user-images.githubusercontent.com/60114072/193860356-10712b21-708c-46dd-a4c9-2e9c72c9376d.png">
 
-
-Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
-
 Deliverable 4.  Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR.  Provide a screenshot showing your results.  
+```
+cd week6
+unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
+```
 
 Cracking Passwords in a Virtual Machine can be an exercise in frustration.  Generally, the performance of john and hashcat are abysmal.  The following [link](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit) describes how to leverage humpty.cyber.local to run your cracks on a decent physical workstation.
 
