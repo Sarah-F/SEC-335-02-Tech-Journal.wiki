@@ -5,7 +5,7 @@
 ```sudo apt-get install seclists```
 * Investigate /usr/share/seclists and spend some time exploring the Passwords/Common-Credentials sub-directory.  Trying some shorter wordlists is probably a good idea before passing in the entire rockyou.txt file to a tool.
 ```
-cd /user/share/seclists
+cd /usr/share/seclists
 ls
 cd Passwords
 cd Common-Credentials
@@ -51,9 +51,28 @@ Deliverable 3.  Examine user Galadriel's shadow entry. Provide a screenshot that
 
 Deliverable 4.  Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR.  Provide a screenshot showing your results.  
 ```
+~exit out of ssh, two exits, from root and perergin/pippin~
 cd week6
 unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
 ```
 
 Cracking Passwords in a Virtual Machine can be an exercise in frustration.  Generally, the performance of john and hashcat are abysmal.  The following [link](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit) describes how to leverage humpty.cyber.local to run your cracks on a decent physical workstation.
+
+```
+cd /usr/share/wordlists
+ls
+gunzip rockyou.txt
+cd
+cd week6
+john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt
+
+
+```
+
+```
+ssh sarah.fornaldes@cyber@192.168.3.123
+nano shadow.txt
+hashcat -n 1800 -a 0 -0 cracked.txt shadow.txt /usr/share/wordlists/rockyou.txt
+
+```
 
