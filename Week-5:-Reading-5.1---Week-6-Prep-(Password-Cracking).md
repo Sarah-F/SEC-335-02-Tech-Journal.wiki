@@ -8,4 +8,6 @@
 ## Create a SHA256 representation for that password too. (figure out how to do this)
 * ```nano passCrack```
 * type code in image
-<img width="478" alt="Deliverable 2" src="https://user-images.githubusercontent.com/60114072/193714539-d89632ee-5d89-4ddc-9a82-042797075198.png">
+<img width="466" alt="Deliverable 2" src="https://user-images.githubusercontent.com/60114072/193715011-d06f8913-644f-435b-907e-23ac88b7be58.png">
+
+https://developer.okta.com/blog/2021/03/05/ultimate-guide-to-password-hashing-in-okta 
