@@ -44,11 +44,10 @@ tail -n 3 /etc/passwd
 * Make a week6 directory, Make 2 text files wit the respective outputs of both commands
 Deliverable 3.  Examine user Galadriel's shadow entry.
 <img width="745" alt="Deliverable 3 1" src="https://user-images.githubusercontent.com/60114072/193857198-7ec94360-2da4-412f-b4da-7c3da3565e1d.png">
-What is the salt?: The salt is everything between the third and fourth $, 
-$poPWvLT/CfA/sXS/$
-<img width="745" alt="Deliverable 3 2" src="https://user-images.githubusercontent.com/60114072/193859772-c339f6e7-25ab-469f-a951-b2f2a272cac8.png">
-What is the hashed salt+password? The hashed salt + password is everything between the fourth and fifth $, the hashed salt + password is $lHbu1...:7:::
-<img width="745" alt="Deliverable 3 3" src="https://user-images.githubusercontent.com/60114072/193859773-0f68fdd1-ef19-4b9f-a567-2f3de6765202.png">
+  * What is the salt?: The salt is everything between the third and fourth $, $poPWvLT/CfA/sXS/$
+<img width="745" alt="Deliverable 3 2" src="https://user-images.githubusercontent.com/60114072/193860311-5579b3c3-8dd3-47dd-837c-dd3d5a9ea01e.png">
+  * What is the hashed salt+password? The hashed salt + password is everything between the fourth and fifth $, the hashed salt + password is $lHbu1...:7:::
+<img width="745" alt="Deliverable 3 3" src="https://user-images.githubusercontent.com/60114072/193860356-10712b21-708c-46dd-a4c9-2e9c72c9376d.png">
 
 
 Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
