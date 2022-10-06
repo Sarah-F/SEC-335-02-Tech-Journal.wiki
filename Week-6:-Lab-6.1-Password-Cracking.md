@@ -66,13 +66,5 @@ cd
 cd week6
 john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt
 
-
-```
-
-```
-ssh sarah.fornaldes@cyber@192.168.3.123
-nano shadow.txt
-hashcat -n 1800 -a 0 -0 cracked.txt shadow.txt /usr/share/wordlists/rockyou.txt
-
 ```
 
