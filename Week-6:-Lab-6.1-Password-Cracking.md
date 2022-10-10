@@ -33,30 +33,30 @@ tail -n 3 /etc/passwd
 tail -n 3 /etc/passwd
 ```
 
-* Deliverable 1.  Provide screenshots similar to the ones above showing the last 3 entries in /etc/passwd and /etc/shadow.
+## Deliverable 1.  Provide screenshots similar to the ones above showing the last 3 entries in /etc/passwd and /etc/shadow.
 * Screenshot of both tail commands
 <img width="768" alt="Deliverable 1" src="https://user-images.githubusercontent.com/60114072/193854240-4826fc2a-e938-49d7-a6ab-4cecbea93db1.png">
 
-* Deliverable 2.  Research what hashing algorithm is being used on this server, one of the fields in /etc/shadow points to the format.  Explain this.
+## Deliverable 2.  Research what hashing algorithm is being used on this server, one of the fields in /etc/shadow points to the format.  Explain this.
   * The hashing algorthim used is SHA-512, SHA-512 hashes always start with $6, and the hashes in /etc/shadow start with $6.
 
 * Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt respectively.
 * Make a week6 directory, Make 2 text files wit the respective outputs of both commands
-Deliverable 3.  Examine user Galadriel's shadow entry. Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
+## Deliverable 3.  Examine user Galadriel's shadow entry. Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
 <img width="745" alt="Deliverable 3 1" src="https://user-images.githubusercontent.com/60114072/193857198-7ec94360-2da4-412f-b4da-7c3da3565e1d.png">
   * What is the salt?: The salt is everything between the third and fourth $. The salt is ```$poPWvLT/CfA/sXS/$```
 <img width="745" alt="Deliverable 3 2" src="https://user-images.githubusercontent.com/60114072/193860311-5579b3c3-8dd3-47dd-837c-dd3d5a9ea01e.png">
   * What is the hashed salt+password? The hashed salt + password is everything after the fourth $, the hashed salt + password is ```$lHbu1...:7:::```
 <img width="745" alt="Deliverable 3 3" src="https://user-images.githubusercontent.com/60114072/193860356-10712b21-708c-46dd-a4c9-2e9c72c9376d.png">
 
-Deliverable 4.  Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR.  Provide a screenshot showing your results.  
+## Deliverable 4.  Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR.  Provide a screenshot showing your results.  
 ```
 ~exit out of ssh, two exits, from root and perergin/pippin~
 cd week6
 unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
 ```
 
-Cracking Passwords in a Virtual Machine can be an exercise in frustration.  Generally, the performance of john and hashcat are abysmal.  The following [link](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit) describes how to leverage humpty.cyber.local to run your cracks on a decent physical workstation.
+* Cracking Passwords in a Virtual Machine can be an exercise in frustration.  Generally, the performance of john and hashcat are abysmal.  The following [link](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit) describes how to leverage humpty.cyber.local to run your cracks on a decent physical workstation.
 
 ```
 cd /usr/share/wordlists
@@ -67,4 +67,36 @@ cd week6
 john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt
 
 ```
+<img width="758" alt="Deliverable 4" src="https://user-images.githubusercontent.com/60114072/194408781-649dfe04-fda1-4c3c-8999-78395a97b00c.png">
+
+* After using John the Ripper to cracked the passwords, you can view them using the following command
+```
+john unshadowed.txt --show
+```
+
+
+## Deliverable 5.  Let's see if you can reverse engineer the shadow file using python.  We will use peregrin.took's bios hash.
+The grayed out area has the plaintext password for gandalf.  Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
+```
+cat /etc/shadow | grep galadriel
+cat galadriel.shadow.txt 
+
+python3 -c 'import crypt; print crypt.crypt("liverpool1","$6$xQjSkN3O")'  
+python3 -c "from passlib.hash import sha512_crypt
+             print(sha512_crypt.hash('galadrielarwen111',salt=''))"  
+```
+
+* Hashcat as a tool is arguably better than JtR. The following syntax is suggested
+* cracked hashes will show up in cracked.txt.  the -m indicates the method or algorithm that produced the hash. Run hashcat -h, grepping for 1800 and you will see how that works.  You will be using hashcat against other types of credentials in future.
+```
+hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt 
+```
+## Deliverable 6. crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below (hit s for status).  Again, consider leveraging humpty or your own physical system for this crack.
+```
+cat cracked.txt
+```
+* Deliverable 6: hashcat command and cat command
+
+## Deliverable 7.  Start a text or csv or markdown file similar to the one below. Include your successful guesses from Week 5 as well as the cracks from this week.  We will need this data in our future adventures.  a listing or screenshot of all your acquired passwords.  This type of material is normally called "loot" in hacker parlance. Documenting uncracked hashes is also a great idea.  You may have better luck cracking them as you learn more about your target or decide to crack on a real workstation instead of a kali vm.
+
 
