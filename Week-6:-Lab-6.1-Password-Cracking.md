@@ -73,7 +73,7 @@ john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt
 ```
 john unshadowed.txt --show
 ```
-
+<img width="556" alt="Deliverable 4 1" src="https://user-images.githubusercontent.com/60114072/194913919-32a7930c-a6a2-4f8e-9466-2c15568c529e.png">
 
 ## Deliverable 5.  Let's see if you can reverse engineer the shadow file using python.  We will use peregrin.took's bios hash.
 The grayed out area has the plaintext password for gandalf.  Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
@@ -89,12 +89,15 @@ cat peregrin.shadow.txt
 python3 -c "from passlib.hash import sha512_crypt 
 print(sha512_crypt.hash('galadrielarwen111',rounds=1000,salt='qIWlkSUTixsoFc/H'))"  
 ```
+<img width="1117" alt="Deliverable  5 1" src="https://user-images.githubusercontent.com/60114072/194913958-148e2507-c511-474f-8664-3b01f554e933.png">
+<img width="965" alt="Deliverable  5 2" src="https://user-images.githubusercontent.com/60114072/194913980-07a54f40-9ba8-4512-b2ea-a8b0d3238f0c.png">
 
 * Hashcat as a tool is arguably better than JtR. The following syntax is suggested
 * cracked hashes will show up in cracked.txt.  the -m indicates the method or algorithm that produced the hash. Run hashcat -h, grepping for 1800 and you will see how that works.  You will be using hashcat against other types of credentials in future.
 ```
 hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt 
 ```
+
 ## Deliverable 6. crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below (hit s for status).  Again, consider leveraging humpty or your own physical system for this crack.
 ```
 cat cracked.txt
