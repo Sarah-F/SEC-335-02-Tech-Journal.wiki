@@ -30,7 +30,7 @@ tail -n 3 /etc/passwd
 
 * As root, dump the last 3 entries in the /etc/shadow file to the terminal using tail. 
 ```
-tail -n 3 /etc/passwd
+tail -n 3 /etc/shadow
 ```
 
 ## Deliverable 1.  Provide screenshots similar to the ones above showing the last 3 entries in /etc/passwd and /etc/shadow.
@@ -77,13 +77,15 @@ john unshadowed.txt --show
 
 ## Deliverable 5.  Let's see if you can reverse engineer the shadow file using python.  We will use peregrin.took's bios hash.
 The grayed out area has the plaintext password for gandalf.  Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
+* Re-ssh into peregrin
 ```
-cat /etc/shadow | grep galadriel
-cat galadriel.shadow.txt 
-
-python3 -c 'import crypt; print crypt.crypt("liverpool1","$6$xQjSkN3O")'  
-python3 -c "from passlib.hash import sha512_crypt
-             print(sha512_crypt.hash('galadrielarwen111',salt=''))"  
+ssh peregrin.took@10.0.5.21
+#pass=28Peregrin
+sudo -i
+cat /etc/shadow | grep peregrin.took
+exit
+cat peregrin.shadow.txt 
+python3 -c "from passlib.hash import sha512_crypt print(sha512_crypt.hash('galadrielarwen111',rounds=100,salt='qIWlkSUTixsoFc/H'))"  
 ```
 
 * Hashcat as a tool is arguably better than JtR. The following syntax is suggested
