@@ -1,3 +1,18 @@
 | user | password | service |
-|------------- | -------------|------------- |
-|bilbo|baggins|aaaa|
+|------------- | -------------------- |------------- |
+|bilbo|Rivendell107|httpd|
+|bilbo.baggins|Frodo2013|ssh|
+|frodo|1Brandywine|httpd|
+|frodo.baggins|Strider2020|ssh|
+|pippin|adminPippin|httpd|
+|peregrin.took (wheel user)|28Peregrin|ssh|
+|samwise|RosieRosie|httpd|
+|samwise.gamgee|Mallorn79|ssh|
+|------------- | -------------------- |------------- |
+|gandalf.grey|gandalfrockyou|ssh|
+|boromir|BoRomir2000Z|ssh|
+|galadriel|galadrielarwen111|ssh|
+
+
+
+
