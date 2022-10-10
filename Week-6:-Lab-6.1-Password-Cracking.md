@@ -84,6 +84,7 @@ ssh peregrin.took@10.0.5.21
 sudo -i
 cat /etc/shadow | grep peregrin.took
 exit
+exit
 cat peregrin.shadow.txt 
 python3 -c "from passlib.hash import sha512_crypt print(sha512_crypt.hash('galadrielarwen111',rounds=100,salt='qIWlkSUTixsoFc/H'))"  
 ```
