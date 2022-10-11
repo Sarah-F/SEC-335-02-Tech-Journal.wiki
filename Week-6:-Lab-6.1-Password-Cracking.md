@@ -97,14 +97,29 @@ print(sha512_crypt.hash('galadrielarwen111',rounds=1000,salt='qIWlkSUTixsoFc/H')
 ```
 hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt 
 ```
+<img width="1054" alt="Deliverable 5 3" src="https://user-images.githubusercontent.com/60114072/194973397-77b264f0-0219-4f99-9863-634ec6b846cc.png">
 
 ## Deliverable 6. crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below (hit s for status).  Again, consider leveraging humpty or your own physical system for this crack.
 ```
 cat cracked.txt
 ```
-* Deliverable 6: hashcat command and cat command
+* Deliverable 6: cat command
+<img width="1023" alt="Deliverable  6" src="https://user-images.githubusercontent.com/60114072/194972965-92ab2a2a-1bdb-49f0-9dc3-679cffd188e6.png">
 
 ## Deliverable 7.  Start a text or csv or markdown file similar to the one below. Include your successful guesses from Week 5 as well as the cracks from this week.  We will need this data in our future adventures.  a listing or screenshot of all your acquired passwords.  This type of material is normally called "loot" in hacker parlance. Documenting uncracked hashes is also a great idea.  You may have better luck cracking them as you learn more about your target or decide to crack on a real workstation instead of a kali vm.
 * https://github.com/Sarah-F/SEC-335-02-Tech-Journal/wiki/Loot:-Passwords-List-for-Class
+
+## Deliverable 8.  Develop your own password cracking content page within your tech-journal or extend the password guessing content already created.  You can include both tools in this page or create a page per tool.  Provide associated links.
+- Document the following:
+* How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.
+* The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
+* the use of unshadow
+* cracking with john
+* cracking with hashcat
+* Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($ or other) to the algorithm.  Link to that.
+
+## Deliverable 9.  As always, reflect on this lab and any challenges or areas you are not clear on.  What do you think about password generators and managers now?
+* The most challenging part about the lab is the long wait for commands like John the Ripper to finish executing. I like password managers and use one myself, it makes life easier remembering one password instead of a bunch of passwords.
+
 
 
