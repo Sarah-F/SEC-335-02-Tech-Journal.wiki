@@ -38,7 +38,7 @@ tail -n 3 /etc/shadow
 <img width="768" alt="Deliverable 1" src="https://user-images.githubusercontent.com/60114072/193854240-4826fc2a-e938-49d7-a6ab-4cecbea93db1.png">
 
 ## Deliverable 2.  Research what hashing algorithm is being used on this server, one of the fields in /etc/shadow points to the format.  Explain this.
-     * Deliverable 2 Answer: The hashing algorthim used is SHA-512, SHA-512 hashes always start with $6, and the hashes in /etc/shadow start with $6.
+     * Deliverable 2 Answer: The hashing algorithm used is SHA-512, SHA-512 hashes always start with $6, and the hashes in /etc/shadow start with $6.
 
 * Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt respectively.
 * - Make a week6 directory, Make 2 text files wit the respective outputs of both commands
