@@ -22,6 +22,7 @@ id
 sudo -i
 ```
 
+# How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.
 * dump the last 3 entries in /etc/passwd file to the terminal using tail
   * make sure you are in root
 ```
@@ -40,6 +41,7 @@ tail -n 3 /etc/shadow
 ## Deliverable 2.  Research what hashing algorithm is being used on this server, one of the fields in /etc/shadow points to the format.  Explain this.
      * Deliverable 2 Answer: The hashing algorithm used is SHA-512, SHA-512 hashes always start with $6, and the hashes in /etc/shadow start with $6.
 
+# The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
 * Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt respectively.
 * - Make a week6 directory, Make 2 text files wit the respective outputs of both commands
 ## Deliverable 3.  Examine user Galadriel's shadow entry. Provide a screenshot that shows each explicitly labeled.  Note, you may see a different format between password hashes.  Some explicitly indicate the number of "rounds".
@@ -49,6 +51,7 @@ tail -n 3 /etc/shadow
   * What is the hashed salt+password? The hashed salt + password is everything after the fourth $, the hashed salt + password is ```$lHbu1...:7:::```
 <img width="745" alt="Deliverable 3 3" src="https://user-images.githubusercontent.com/60114072/193860356-10712b21-708c-46dd-a4c9-2e9c72c9376d.png">
 
+# the use of unshadow
 ## Deliverable 4.  Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR.  Provide a screenshot showing your results.  
 ```
 ~exit out of ssh, two exits, from root and perergin/pippin~
@@ -56,6 +59,7 @@ cd week6
 unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
 ```
 
+# cracking with john
 * Cracking Passwords in a Virtual Machine can be an exercise in frustration.  Generally, the performance of john and hashcat are abysmal.  The following [link](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit) describes how to leverage humpty.cyber.local to run your cracks on a decent physical workstation.
 
 ```
@@ -92,6 +96,7 @@ print(sha512_crypt.hash('galadrielarwen111',rounds=1000,salt='qIWlkSUTixsoFc/H')
 <img width="1117" alt="Deliverable  5 1" src="https://user-images.githubusercontent.com/60114072/194913958-148e2507-c511-474f-8664-3b01f554e933.png">
 <img width="965" alt="Deliverable  5 2" src="https://user-images.githubusercontent.com/60114072/194913980-07a54f40-9ba8-4512-b2ea-a8b0d3238f0c.png">
 
+# cracking with hashcat
 * Hashcat as a tool is arguably better than JtR. The following syntax is suggested
 * cracked hashes will show up in cracked.txt.  the -m indicates the method or algorithm that produced the hash. Run hashcat -h, grepping for 1800 and you will see how that works.  You will be using hashcat against other types of credentials in future.
 ```
@@ -111,15 +116,17 @@ cat cracked.txt
 
 ## Deliverable 8.  Develop your own password cracking content page within your tech-journal or extend the password guessing content already created.  You can include both tools in this page or create a page per tool.  Provide associated links.
 - Document the following:
-* How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.
-* The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
-* the use of unshadow
-* cracking with john
-* cracking with hashcat
+* How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash?  Some lines don't even have a hash.  (Look at headers)
+* The format of the shadow file, with emphasis on username, algorithm, salt and hash.  (Look at headers)
+* the use of unshadow. (Look at headers)
+* cracking with john. (Look at headers)
+* cracking with hashcat. (Look at headers)
 * Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($ or other) to the algorithm.  Link to that.
+  * https://www.cyberciti.biz/faq/understanding-etcshadow-file/
 
 ## Deliverable 9.  As always, reflect on this lab and any challenges or areas you are not clear on.  What do you think about password generators and managers now?
 * The most challenging part about the lab is the long wait for commands like John the Ripper to finish executing. I like password managers and use one myself, it makes life easier remembering one password instead of a bunch of passwords.
+
 
 
 
