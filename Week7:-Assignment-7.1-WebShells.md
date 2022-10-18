@@ -28,9 +28,16 @@ ls
 php -S 127.0.0.1:8090 -t .
 ```
 * Open another terminal and examine the contents of your php file.  This extraordinarily simple file has been a tool used in many exploits. Note that the Get Request Parameter 'cmd' contains the string to be executed. To use it properly, spaces need to be replaced with '+'.  Not all webshells have this issue.
+  * Open another terminal
+```
+cd /week7/webshell
+cat simple-backdoor.php
+```
 * Experiment with this or other webshells you find.
 
 ### Deliverable 1:  Provide a screenshot of your own /etc/passwd dump similar to the one below
+* Open chrome,  type. the following into the search bar
+```127.0.0.1:8090/simple-backdoor.php?cmd=cat+/etc/passwd
 
 ### Deliverable 2.  Figure out how to do the same thing without the web browser using curl at the kali terminal. Provide a screenshot similar to the one below.
 
