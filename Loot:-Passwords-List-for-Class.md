@@ -12,6 +12,8 @@
 |gandalf.grey|gandalfrockyou|ssh|
 |boromir|BoRomir2000Z|ssh|
 |galadriel|galadrielarwen111|ssh|
+| ------------- | -------------------------------- | ------------- |
+|root|1Tookie|mysql|mediawiki database
 
 
 
