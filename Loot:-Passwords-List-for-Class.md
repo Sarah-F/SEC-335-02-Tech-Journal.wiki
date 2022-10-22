@@ -13,7 +13,7 @@
 |boromir|BoRomir2000Z|ssh|
 |galadriel|galadrielarwen111|ssh|
 | ------------- | -------------------------------- | ------------- |
-|root|1Tookie|mysql|mediawiki database
+|root|1Tookie|localhost, mysql (mediawiki database)|
 
 
 
