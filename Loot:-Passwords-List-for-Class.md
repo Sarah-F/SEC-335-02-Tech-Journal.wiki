@@ -13,7 +13,10 @@
 |boromir|BoRomir2000Z|ssh|
 |galadriel|galadrielarwen111|ssh|
 | ------------- | -------------------------------- | ------------- |
+| Lab 7.1| |
 |root|1Tookie|localhost, mysql (mediawiki database)|
+|Pippin|palentir|ftp|
+
 
 
 
