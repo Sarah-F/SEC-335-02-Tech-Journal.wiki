@@ -15,7 +15,7 @@
 | ------------- | -------------------------------- | ------------- |
 | Lab 7.1| |
 |root|1Tookie|localhost, mysql (mediawiki database)|
-|Pippin|palentir|ftp|
+|Pippin|palentir|ssh|
 
 
 
