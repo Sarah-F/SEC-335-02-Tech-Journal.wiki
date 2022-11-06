@@ -44,7 +44,7 @@ ls /
 * run ```ip a``` to find your inet address
 <img width="573" alt="Deliverable 2a" src="https://user-images.githubusercontent.com/60114072/200026397-7761897b-5d12-4323-8bef-2b3846b97265.png">
 
-* Open Pippin back up with weevely in a new terminal page
+* Open Pippin back
 ```
 cp /usr/share/webshells/php/simple-backdoor.php .
 mv simple-backdoor.php sarah-backdoor3.php
