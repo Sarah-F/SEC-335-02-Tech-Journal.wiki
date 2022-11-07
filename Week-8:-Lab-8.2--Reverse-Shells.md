@@ -108,6 +108,7 @@ whoami
 
 ### Deliverable 4.  Hit the internet, see if you can create a python2,3 or php reverse shell on any of the linux targets.  Provide a screenshot similar to the one below as well as the full text of the command used and the results of the id command invoked on the rocky through the reverse shell.
 * https://highon.coffee/blog/reverse-shell-cheat-sheet/
+* in kali
 ```
 // Terminal Window 1
 ssh sarah.fornaldes@cyber@10.0.17.200
