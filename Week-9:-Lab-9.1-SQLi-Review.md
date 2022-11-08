@@ -53,3 +53,4 @@ cd /week9/sqli-labs-php7/Less-1
 sudo nano index.php
 ```
 * Add the following lines:
+<img width="845" alt="Deliverable 0" src="https://user-images.githubusercontent.com/60114072/200614630-c1178f80-35e6-46ef-bffd-bf95f6a97a4b.png">
