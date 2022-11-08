@@ -30,7 +30,7 @@ cd sqli-labs-php7
 sudo nano sql-connections/db-creds.inc
 ```
 ![image](https://user-images.githubusercontent.com/60114072/200608065-6e6533ba-9c21-41f9-a4d0-f6dcf1b9c33f.png)
-* for $dbuser, change root to your username and add a password, ```^x,y```
+* for $dbuser, add a password, ```^x,y```
 
 ## start the application
 * access the application and click on the Setup/reset Database for labs link.
