@@ -41,7 +41,7 @@ php -S 127.0.0.1:8090 -t .
 * open a browser web page, enter ```127.0.0.1:8090``` in search bar
 ![image](https://user-images.githubusercontent.com/60114072/200610340-f3d55c24-1aec-4373-8e76-a8a71b22aa06.png)
 * open a browser web page, enter ```127.0.0.1:8090/sql-connections/setup-db.php``` in search bar
-![image](https://user-images.githubusercontent.com/60114072/200610683-8e1ba205-f43f-4301-8d8d-a185bc98a03f.png)
+![image](https://user-images.githubusercontent.com/60114072/200627003-27b182ac-10b1-4012-8031-230c8a34b527.png)
 ![image](https://user-images.githubusercontent.com/60114072/200611236-ab161bb8-2e88-4931-8d19-3dffc77a598f.png)
 ![image](https://user-images.githubusercontent.com/60114072/200611459-d303e12b-3cac-4ab3-9659-ca7b2b724298.png)
 
@@ -57,6 +57,10 @@ sudo nano index.php
 
 * Go through the following [SQLi walk through](https://dinohacks.blogspot.com/2019/09/audi-sqli-labs-lesson-1-walkthrough.html)
 * Capture and label screenshots for:
+```
+cd /week9/sqli-labs-php7
+php -S 127.0.0.1:8090 -t .
+```
 * Open chrome, enter ```localhost/sqli-labs-php7/Less-1/``` in search bar
 
 ### Deliverable 1. Display the Login name and password for arbitrary user
