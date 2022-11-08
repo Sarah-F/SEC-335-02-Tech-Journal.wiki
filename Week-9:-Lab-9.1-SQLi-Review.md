@@ -13,8 +13,8 @@ sudo mysql_secure_installation
 ```
 Switch to unix_socket authentication [Y/n] n
 Change the root password? [Y/n] Y
-Remove anonymous users? 
-Disallow root login remotely? [Y/n] y[Y/n] y
+Remove anonymous users? [Y/n] y
+Disallow root login remotely? [Y/n] y
 Remove test database and access to it? [Y/n] y
 Reload privilege tables now? [Y/n] y
 ```
