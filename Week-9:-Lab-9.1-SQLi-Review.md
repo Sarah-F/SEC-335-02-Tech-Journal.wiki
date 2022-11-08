@@ -53,7 +53,7 @@ cd /week9/sqli-labs-php7/Less-1
 sudo nano index.php
 ```
 * Add the following lines:
-<img width="845" alt="Deliverable 0" src="https://user-images.githubusercontent.com/60114072/200614630-c1178f80-35e6-46ef-bffd-bf95f6a97a4b.png">
+<img width="849" alt="Deliverable 0" src="https://user-images.githubusercontent.com/60114072/200628431-f7df5778-55f9-4568-afab-180bcbc9633f.png">
 
 * Go through the following [SQLi walk through](https://dinohacks.blogspot.com/2019/09/audi-sqli-labs-lesson-1-walkthrough.html)
 * Capture and label screenshots for:
