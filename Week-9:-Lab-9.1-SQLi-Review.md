@@ -111,5 +111,5 @@ php -S 127.0.0.1:8090 -t .
 * Provide a screenshot showing the results of dumping the user's table.
 
 ```
-sqlmap - u http://127.0.0.1:8090/Less-1/?id=1 -T users --level 2 --risk 2 --dump
+sqlmap -u http://127.0.0.1:8090/Less-1/?id=1 -T users --level 2 --risk 2 --dump
 ```
