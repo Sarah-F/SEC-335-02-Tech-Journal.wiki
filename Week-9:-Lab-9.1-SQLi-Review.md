@@ -113,3 +113,6 @@ php -S 127.0.0.1:8090 -t .
 ```
 sqlmap -u http://127.0.0.1:8090/Less-1/?id=1 -T users --level 2 --risk 2 --dump
 ```
+<img width="599" alt="Deliverable 7a" src="https://user-images.githubusercontent.com/60114072/201427004-187081dc-63c4-49a3-98ce-ff21dd18e21a.png">
+* Deliverable 7:
+<img width="595" alt="Deliverable 7" src="https://user-images.githubusercontent.com/60114072/201427014-51af75c4-7907-4d11-860c-13a17a5e4adf.png">
