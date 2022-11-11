@@ -38,7 +38,7 @@ done
 * Open wireshark
     * select wg0 to start packet capture
 * open terminal, type the following in the command line
-    * ```nmap =sn 10.0.5.21"```
+    * ```nmap -sn 10.0.5.21"```
 * Deliverable 4: take pic of wireshark results and terminal output
 
 ## Deliverable 6.  Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep.txt similarly to the code written for ping and fping.  Take a screenshot that shows the execution and output.
