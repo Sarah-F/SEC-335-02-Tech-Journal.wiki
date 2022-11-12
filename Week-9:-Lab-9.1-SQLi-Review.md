@@ -61,7 +61,9 @@ sudo nano index.php
 cd /week9/sqli-labs-php7
 php -S 127.0.0.1:8090 -t .
 ```
-* Open chrome, enter ```localhost/sqli-labs-php7/Less-1/``` in search bar
+* Open chrome, enter ```127.0.0.1:8090``` in search bar, click on SQLI-LABS Page1(Basic Challenges), click on Less-1, enter the following web addresses in the search bar, you will only need to add everything after Less-1
+<img width="1440" alt="Deliverable 0 5" src="https://user-images.githubusercontent.com/60114072/201456518-ddb64768-bc30-4a56-bbaf-998905941d84.png">
+
 
 ### Deliverable 1. Display the Login name and password for arbitrary user
 * Open chrome, enter the following in search bar
