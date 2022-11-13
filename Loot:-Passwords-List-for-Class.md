@@ -16,6 +16,10 @@
 | Lab 7.1| |
 |root|1Tookie|localhost, mysql (mediawiki database)|
 |Pippin|palentir|ssh|
+| ------------- | -------------------------------- | ------------- |
+| Lab 9.2| |
+|administrator@10.0.5.31| |
+|admistrator|Moria2Featon6|ssh|
 
 
 
