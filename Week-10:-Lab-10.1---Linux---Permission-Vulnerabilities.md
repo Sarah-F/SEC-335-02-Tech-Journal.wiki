@@ -49,15 +49,14 @@ sudo ./effective_user
 <img width="380" alt="Deliverable 1" src="https://user-images.githubusercontent.com/60114072/201815253-220d5b37-f4fd-4ad0-8324-95b3361c0f76.png">
 
 ## Deliverable 2.  What are the octal (numeric) permissions of the effective_user program?  Using ls -l you should be able to calculate these permissions, you can also use the "stat" program as a shortcut.  Remember r=4,w=2, x=1, and "-" is a 0
+* 💡The octal code is not intuitive.  The /usr/bin/passwd program has the suid bit set which means that the program runs with the owner's permissions (root).  This makes sense because when a normal user changes their password the /etc/passwd and /etc/shadow files must be changed.  Note the leading 4 in the octal code.  This indicates a suid executable (the 'x' is implied).
 ```
 ls -l effective_user
 
 ls -l /usr/bin/passwd
 stat /usr/bin/passwd
 ```
-<img width="599" alt="Deliverable 2" src="https://user-images.githubusercontent.com/60114072/201815726-94a8905d-c825-4abc-be91-0864da424caf.png">
-
-* 💡The octal code is not intuitive.  The /usr/bin/passwd program has the suid bit set which means that the program runs with the owner's permissions (root).  This makes sense because when a normal user changes their password the /etc/passwd and /etc/shadow files must be changed.  Note the leading 4 in the octal code.  This indicates a suid executable (the 'x' is implied).
+<img width="599" alt="Deliverable 2" src="https://user-images.githubusercontent.com/60114072/201968583-2cca63ca-a92e-4faf-be0b-bd5a528bf4e4.png">
 
 ## Deliverable 3.  Figure out how to change the ownership of your c program executable such that the file is owned by user: root and group: root.  Once you've done that, add the suid bit to the program (this is shown in the screenshot) and execute the program as a normal user.  Provide a screenshot similar to the one below:
 ```
@@ -66,6 +65,8 @@ ls -l
 sudo chmod u+s effective_user
 ./effective_user
 ```
+<img width="572" alt="Deliverable 3" src="https://user-images.githubusercontent.com/60114072/201968698-bea38a1b-7ee3-4b54-a55c-e82f1273e360.png">
+
 ## Deliverable 4. Hit the internet and find a means to search for suid programs across your kali system.  Do so as a normal user as this is a privilege escalation technique you might use.  Make sure to document this.  You will need to deal with permissions errors by piping those to /dev/null.  Provide a screenshot showing your command and listing similar to that below.  Your own sudo program should be in the list.
 (search term: suid privilege escalation)
 * https://medium.com/go-cyber/linux-privilege-escalation-with-suid-files-6119d73bc620#:~:text=Definition%3A%20SUID%20(Set%20owner%20User,Unix%20system%20called%20privilege%20escalation.
