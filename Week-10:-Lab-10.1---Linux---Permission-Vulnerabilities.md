@@ -65,7 +65,7 @@ ls -l
 sudo chmod u+s effective_user
 ./effective_user
 ```
-<img width="572" alt="Deliverable 3" src="https://user-images.githubusercontent.com/60114072/201968698-bea38a1b-7ee3-4b54-a55c-e82f1273e360.png">
+<img width="572" alt="Deliverable 3" src="https://user-images.githubusercontent.com/60114072/201969020-351b2dc4-0def-4630-90e6-7320822a53b3.png">
 
 ## Deliverable 4. Hit the internet and find a means to search for suid programs across your kali system.  Do so as a normal user as this is a privilege escalation technique you might use.  Make sure to document this.  You will need to deal with permissions errors by piping those to /dev/null.  Provide a screenshot showing your command and listing similar to that below.  Your own sudo program should be in the list.
 (search term: suid privilege escalation)
