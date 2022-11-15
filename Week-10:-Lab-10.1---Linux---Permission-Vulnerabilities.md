@@ -78,15 +78,26 @@ find / -perm -u=s -type f 2>/dev/null
 ```
 ssh sarah.fornaldes@cyber@10.0.17.200
 find / -perm -u=s -type f 2>/dev/null
+exit
 ```
 <img width="585" alt="Deliverable 5" src="https://user-images.githubusercontent.com/60114072/201956793-d8a7f06a-a18d-4c78-a9cb-a2a3e2f62456.png">
 
 ## rwx errors
 ## Deliverable 6.  Consider the following screenshot.  This user created a file under /etc/ that is world writable. Were this file to be of any security relevance, this could be a problem.  Create such a file, and figure out how to find it.  Show your command.
+* NOTE: When you do chmod o+w, when you do find -o=w, this works for all find commands, look at deliverable 3 and 4 u+s -> -u=s
 ```
 sudo nano /etc/test.txt
 ^x,y (makes file, don't put anything inside)
+ls /etc/test.txt
 sudo chmod o+w /etc/test.txt
 find /etc/test.txt -perm -o=w -type f 2>/dev/null
+```
+<img width="450" alt="Deliverable 6" src="https://user-images.githubusercontent.com/60114072/201962845-407f460f-f613-4906-91c2-4656e6bdb8f8.png">
 
+
+Deliverable 7.  A world writable file has been hidden on rocky.  Please hunt it down.  Provide a screenshot that shows the command and file found.  It will start with an 's'. (note, the sys and proc directories will give you a lot of false positives)
+```
+ssh sarah.fornaldes@cyber@10.0.17.200
+find /etc/test.txt -perm -o=w -type f 2>/dev/null
+exit
 ```
