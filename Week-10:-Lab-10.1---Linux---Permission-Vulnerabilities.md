@@ -1,5 +1,7 @@
 # Lab 10.1 - Linux - Permission Vulnerabilities
 
+* note: created week10 folder
+
 ## suid programs
 * 💡The following 'C' program prints out the "effective user name" of the running process as opposed to the user who invoked that process. So if bob runs this program, bob would be printed out.  If it is run as sudo, root would be printed out.  If the suid bit is set, the owner of the file will be the effective user.  So if root owns the file and bob runs it, the effective user will be root.
 
@@ -35,4 +37,35 @@ int main(int argc, char *argv[])
      exit (EXIT_FAILURE);
   }
 }
+^x,y
 ```
+## Deliverable 1.  Using the code above, create a file called effective_user.c and compile and execute the file as a normal user and using sudo.  Provide a screenshot similar to the one below.
+```
+ls
+gcc effective_user.c -o effective_user
+./effective_user
+sudo ./effective_user
+```
+## Deliverable 2.  What are the octal (numeric) permissions of the effective_user program?  Using ls -l you should be able to calculate these permissions, you can also use the "stat" program as a shortcut.  Remember r=4,w=2, x=1, and "-" is a 0
+```
+ls -l effective_user
+
+ls -l /usr/bin/passwd
+stat /usr/bin/passwd
+
+```
+* 💡The octal code is not intuitive.  The /usr/bin/passwd program has the suid bit set which means that the program runs with the owner's permissions (root).  This makes sense because when a normal user changes their password the /etc/passwd and /etc/shadow files must be changed.  Note the leading 4 in the octal code.  This indicates a suid executable (the 'x' is implied).
+
+## Deliverable 3.  Figure out how to change the ownership of your c program executable such that the file is owned by user: root and group: root.  Once you've done that, add the suid bit to the program (this is shown in the screenshot) and execute the program as a normal user.  Provide a screenshot similar to the one below:
+```
+sudo chown root:root effective_user 
+ls -l
+sudo chmod u+s effective_user
+./effective_user
+
+## Deliverable 4. Hit the internet and find a means to search for suid programs across your kali system.  Do so as a normal user as this is a privilege escalation technique you might use.  Make sure to document this.  You will need to deal with permissions errors by piping those to /dev/null.  Provide a screenshot showing your command and listing similar to that below.  Your own sudo program should be in the list.
+```
+find / -perm -u=s -type f 2>/dev/null
+```
+
+## Deliverable 5.  A suid program has been hidden on rocky (10.0.17.200).  Please hunt it down.  Provide a screenshot that shows the command and file found.  It will be obvious and the name will start with a 'b'.
