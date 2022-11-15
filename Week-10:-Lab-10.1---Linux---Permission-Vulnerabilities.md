@@ -68,8 +68,8 @@ sudo chmod u+s effective_user
 ```
 ## Deliverable 4. Hit the internet and find a means to search for suid programs across your kali system.  Do so as a normal user as this is a privilege escalation technique you might use.  Make sure to document this.  You will need to deal with permissions errors by piping those to /dev/null.  Provide a screenshot showing your command and listing similar to that below.  Your own sudo program should be in the list.
 (search term: suid privilege escalation)
-https://medium.com/go-cyber/linux-privilege-escalation-with-suid-files-6119d73bc620#:~:text=Definition%3A%20SUID%20(Set%20owner%20User,Unix%20system%20called%20privilege%20escalation.
-https://www.hackingarticles.in/linux-privilege-escalation-using-suid-binaries/
+* https://medium.com/go-cyber/linux-privilege-escalation-with-suid-files-6119d73bc620#:~:text=Definition%3A%20SUID%20(Set%20owner%20User,Unix%20system%20called%20privilege%20escalation.
+* https://www.hackingarticles.in/linux-privilege-escalation-using-suid-binaries/
 ```
 find / -perm -u=s -type f 2>/dev/null
 ```
@@ -95,11 +95,11 @@ find /etc/test.txt -perm -o=w -type f 2>/dev/null
 ```
 <img width="450" alt="Deliverable 6" src="https://user-images.githubusercontent.com/60114072/201962845-407f460f-f613-4906-91c2-4656e6bdb8f8.png">
 
-
 Deliverable 7.  A world writable file has been hidden on rocky.  Please hunt it down.  Provide a screenshot that shows the command and file found.  It will start with an 's'. (note, the sys and proc directories will give you a lot of false positives)
-https://www.baeldung.com/linux/find-exclude-paths
+* https://www.baeldung.com/linux/find-exclude-paths
 ```
 ssh sarah.fornaldes@cyber@10.0.17.200
 find / -not -path '*/sys/*' -not -path '*/proc/*' -type f -perm -o=w 2>/dev/null
 exit
 ```
+<img width="582" alt="Deliverable 7" src="https://user-images.githubusercontent.com/60114072/201967437-b44d453b-b8d8-4ceb-a3ac-d3462e865821.png">
