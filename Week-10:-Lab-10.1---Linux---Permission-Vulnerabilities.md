@@ -70,5 +70,11 @@ sudo chmod u+s effective_user
 ```
 find / -perm -u=s -type f 2>/dev/null
 ```
+<img width="396" alt="Deliverable 4" src="https://user-images.githubusercontent.com/60114072/201817288-fb3c3eaf-6944-4a1b-b65a-69bc04f3304d.png">
 
 ## Deliverable 5.  A suid program has been hidden on rocky (10.0.17.200).  Please hunt it down.  Provide a screenshot that shows the command and file found.  It will be obvious and the name will start with a 'b'.
+```
+ssh sarah.fornaldes@cyber@10.0.17.200
+find / -perm -u=s -type f 2>/dev/null
+
+```
