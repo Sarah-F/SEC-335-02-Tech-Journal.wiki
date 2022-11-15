@@ -85,6 +85,7 @@ find / -perm -u=s -type f 2>/dev/null
 ## Deliverable 6.  Consider the following screenshot.  This user created a file under /etc/ that is world writable. Were this file to be of any security relevance, this could be a problem.  Create such a file, and figure out how to find it.  Show your command.
 ```
 sudo nano /etc/test.txt
+^x,y (makes file, don't put anything inside)
 sudo chmod o+w /etc/test.txt
 find /etc/test.txt -perm -o=w -type f 2>/dev/null
 
