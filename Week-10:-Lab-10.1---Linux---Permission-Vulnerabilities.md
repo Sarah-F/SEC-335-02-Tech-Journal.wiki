@@ -67,6 +67,8 @@ sudo chmod u+s effective_user
 ./effective_user
 ```
 ## Deliverable 4. Hit the internet and find a means to search for suid programs across your kali system.  Do so as a normal user as this is a privilege escalation technique you might use.  Make sure to document this.  You will need to deal with permissions errors by piping those to /dev/null.  Provide a screenshot showing your command and listing similar to that below.  Your own sudo program should be in the list.
+(search term: suid privilege escalation)
+https://medium.com/go-cyber/linux-privilege-escalation-with-suid-files-6119d73bc620#:~:text=Definition%3A%20SUID%20(Set%20owner%20User,Unix%20system%20called%20privilege%20escalation.
 ```
 find / -perm -u=s -type f 2>/dev/null
 ```
@@ -76,5 +78,14 @@ find / -perm -u=s -type f 2>/dev/null
 ```
 ssh sarah.fornaldes@cyber@10.0.17.200
 find / -perm -u=s -type f 2>/dev/null
+```
+<img width="585" alt="Deliverable 5" src="https://user-images.githubusercontent.com/60114072/201956793-d8a7f06a-a18d-4c78-a9cb-a2a3e2f62456.png">
+
+## rwx errors
+## Deliverable 6.  Consider the following screenshot.  This user created a file under /etc/ that is world writable. Were this file to be of any security relevance, this could be a problem.  Create such a file, and figure out how to find it.  Show your command.
+```
+sudo nano /etc/test.txt
+sudo chmod o+w /etc/test.txt
+find /etc/test.txt -perm -o=w -type f 2>/dev/null
 
 ```
