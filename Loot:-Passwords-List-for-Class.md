@@ -20,6 +20,21 @@
 | Lab 9.2| |
 |administrator@10.0.5.31| |
 |admistrator|Moria2Featon6|ssh|
+| ------------- | -------------------------------- | ------------- |
+| Lab 10.2| |
+|gandalf|pwdGandalf|httpd|
+|gandalf.grey|pwdGandalf|httpd|
+|admin|1991Gandalf|httpd|
+|administrator|Gandalf1992|httpd|
+|root|Gandalfpw|httpd|
+|bilbo|Gandalf1998|httpd|
+|frodo|adminGandalf|httpd|
+|pippin|Gandalfsys|httpd|
+|samwise|pwGandalf|httpd|
+
+
+
+
 
 
 
