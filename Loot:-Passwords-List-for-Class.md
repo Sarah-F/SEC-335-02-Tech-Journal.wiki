@@ -33,7 +33,7 @@
 |samwise|pwGandalf|httpd|
 |none of the above worked|||
 |gandalf|shallnotpass|httpd|
-|admin or administrator|gandalfthewhite| |
+|gandalf|gandalfthewhite| |
 
 
 
