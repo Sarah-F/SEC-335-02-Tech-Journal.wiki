@@ -164,4 +164,4 @@ cat root-flag.txt
 <img width="359" alt="Deliverable 2j" src="https://user-images.githubusercontent.com/60114072/204158397-190a3454-6b72-4b0c-aeca-0cdeb804d603.png">
 
 ### Reflection
-* This lab was different, it was interesting using metasploit via the command line, I had difficulty getting the exploit to run, but all I needed to do was to change the targetURI.
+* This lab was different, it was interesting using metasploit via the command line, I had difficulty getting the exploit to run, but all I needed to do was to change the targetURI. It was also nice to be able to get the command line version of metasploit to work because I tried to do this last week in order to exploit nancurunir.
